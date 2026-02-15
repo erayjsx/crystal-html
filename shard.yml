@@ -1,0 +1,11 @@
+name: crystal-html
+version: 0.1.0
+
+description: Macro-driven HTML DSL for Crystal with React-like component syntax
+
+authors:
+  - Eray can Topcu <erayjsx@gmail.com>
+
+crystal: '>= 1.19.1'
+
+license: MIT
